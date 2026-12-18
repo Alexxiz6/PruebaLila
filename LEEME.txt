@@ -1,0 +1,15 @@
+PARA MI NAYU — proyecto móvil
+
+VISTA PREVIA LOCAL:
+1. Descomprime este ZIP.
+2. Mantén index.html y la carpeta assets juntos.
+3. Abre index.html con Chrome.
+4. Los vídeos incrustados necesitan conexión a internet. Si Chrome no reproduce los iframes al abrir el archivo local, prueba el enlace publicado en GitHub Pages.
+
+GITHUB PAGES:
+1. Crea un repositorio y sube index.html, LEEME.txt y la carpeta assets (no subas solo el ZIP).
+2. En Settings > Pages, elige Deploy from a branch.
+3. Selecciona main y / (root), guarda.
+4. Espera a que GitHub publique la página.
+
+Los tres reproductores usan los IDs de YouTube que proporcionaste: qNHcVevz7wo, Vte_kf5CSSM y rr53wxxO2P0.
